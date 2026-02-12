@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - The Glitch Zone</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Jolly+Lodger&family=Rubik+Glitch&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="main-nav">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="img/logo2.svg" alt="Logo">
+            </a>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        
+            <ul class="nav-links">
+                <li><a href="index.html#zones">Zones</a></li>
+                <li><a href="index.html#games">Games</a></li>
+                <li><a href="index.html#pricing">Pricing</a></li>
+                <li><a href="events.html" class="active-page">Tournaments</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container text-center">
+            <h1 class="glitch-title">TOURNAMENT CALENDAR</h1>
+            <p class="subtitle">Join the game, win prizes, become a legend.</p>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container">
+            
+            <div class="event-card">
+                <div class="event-date">
+                    <span class="day">12</span>
+                    <span class="month">MAY</span>
+                </div>
+                <div class="event-details">
+                    <h3>FIFA 25 NIGHT TOURNAMENT</h3>
+                    <p class="event-meta">Time: 20:00 | Entry: 30 PLN | Platform: PS5</p>
+                    <p>Classic 1v1 tournament. Grand Prize: 500 PLN + 1 Month Open Pass. Knockout bracket, free drinks for participants.</p>
+                </div>
+                <div class="event-action">
+                    <a href="index.html#contact" class="btn-neon">SIGN UP</a>
+                </div>
+            </div>
+
+            <div class="event-card">
+                <div class="event-date neon-border-pink">
+                    <span class="day">18</span>
+                    <span class="month">MAY</span>
+                </div>
+                <div class="event-details">
+                    <h3 style="color: var(--neon-pink);">CS2: 5vs5 LAN PARTY</h3>
+                    <p class="event-meta">Time: 10:00 | Entry: 100 PLN (Team) | Platform: PC PRO</p>
+                    <p>Gather your crew and dominate the server. BO3 format. Gear provided by Glitch Zone (Zowie 240Hz). Finals streamed on Twitch.</p>
+                </div>
+                <div class="event-action">
+                    <a href="index.html#contact" class="btn-neon pink-btn">REGISTER</a>
+                </div>
+            </div>
+
+            <div class="event-card">
+                <div class="event-date">
+                    <span class="day">25</span>
+                    <span class="month">MAY</span>
+                </div>
+                <div class="event-details">
+                    <h3>BOARD GAME NIGHT</h3>
+                    <p class="event-meta">Time: 18:00 | Entry: Free | Zone: Tabletop</p>
+                    <p>Come alone or with friends. Tonight we test new releases. Instructors explain the rules. Catan tournament with prizes.</p>
+                </div>
+                <div class="event-action">
+                    <a href="index.html#contact" class="btn-neon">JOIN</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            
+            <div class="footer-branding">
+                <p>© 2025 THE GLITCH ZONE.</p>
+                <p class="footer-sub">DESIGNED FOR GAMERS.</p>
+            </div>
+
+            <div class="footer-credits">
+                <h4>MEDIA REFERENCES (UNSPLASH):</h4>
+                <ul class="credits-list">
+                    <li><a href="https://unsplash.com/photos/white-and-black-round-light-KV2vFOYItcY" target="_blank">PC Hardware (KV2v)</a></li>
+                    <li><a href="https://unsplash.com/photos/gaming-room-with-arcade-machines-m3hn2Kn5Bns" target="_blank">Arcade Room (m3hn)</a></li>
+                    <li><a href="https://unsplash.com/photos/dualshock-4-k4Akpt5-Sfk" target="_blank">Controller (k4Ak)</a></li>
+                    <li><a href="https://unsplash.com/photos/a-room-filled-with-lots-of-computer-desks-and-chairs-GVbd5btrqeA" target="_blank">LAN Center (GVbd)</a></li>
+                    <li><a href="https://unsplash.com/photos/person-sitting-on-gaming-chair-while-playing-video-game-Mf23RF8xArY" target="_blank">Gamer (Mf23)</a></li>
+                </ul>
+            </div>
+            
+        </div>
+    </footer>
+    
+     <script>
+        const hamburger = document.querySelector(".hamburger");
+        const navMenu = document.querySelector(".nav-links");
+
+        hamburger.addEventListener("click", () => {
+            hamburger.classList.toggle("active");
+            navMenu.classList.toggle("active");
+        });
+
+        document.querySelectorAll(".nav-links a").forEach(n => n.addEventListener("click", () => {
+            hamburger.classList.remove("active");
+            navMenu.classList.remove("active");
+        }));
+    </script>
+</body>
+</html>
