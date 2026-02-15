@@ -2,7 +2,7 @@
 
 This is my project for the Multimedia Systems class. It is a responsive website for a fictional gaming center called "The Glitch Zone".
 
-**Link to the website:** https://tudiw.github.io/the-glitch-zone/index.html#
+**Link to the website:** https://tudiw.github.io/the-glitch-zone/
 
 ---
 
